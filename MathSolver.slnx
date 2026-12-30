@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="MathSolver/MathSolver.csproj"/>
+  <Project Path="MathSolver.Core/MathSolver.Core.csproj" />
+  <Project Path="MathSolver.UI/MathSolver.UI.csproj" />
+  <Project Path="MathSolver.Tests/MathSolver.Tests.csproj" />
 </Solution>
