@@ -1,3 +1,5 @@
 [*.cs]
 dotnet_diagnostic.RCS1123.severity = none
 dotnet_diagnostic.IDE0290.severity = none
+dotnet_diagnostic.RCS1170.severity = none
+dotnet_diagnostic.RCS1037.severity = none
