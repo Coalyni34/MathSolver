@@ -5,3 +5,5 @@ dotnet_diagnostic.RCS1170.severity = none
 dotnet_diagnostic.RCS1037.severity = none
 dotnet_diagnostic.IDE0028.severity = none
 dotnet_diagnostic.IDE0306.severity = none
+dotnet_diagnostic.IDE0130.severity = none
+dotnet_diagnostic.RCS1001.severity = none
